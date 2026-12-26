@@ -1,5 +1,7 @@
 # 星潮模拟交易所（模拟盘）
 
+构建：GitHub Actions `Build unsigned IPA`，产物为未签名 IPA，用全能签签名安装。
+
 iOS 原生 Swift + SwiftUI 加密货币模拟交易所。真实行情、虚拟资金、模拟下单。
 原创名称和图标，不用任何真实交易所的名称和 Logo。没有充值、提现、转账。
 
